@@ -1,5 +1,4 @@
 #include <stdio.h>
-
 int main() {
  int a=98,b=56;
     printf("enter the a value a :%d\n",a);
