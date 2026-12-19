@@ -1,0 +1,10 @@
+#include <stdio.h>
+
+int main() {
+ int a=10,b=20;
+    printf("enter the a value a :%d\n",a);
+    printf("enter the a value b :%d\n",b);
+    int sum =a+b;
+    printf("sum of the a and b :%d\n",sum);
+    return 0;
+}
